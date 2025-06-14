@@ -1,41 +1,95 @@
-## 📋 Description:
-This script allows you to export each individual layer of your Aseprite file into separate image files. It supports:
+# 🎨 Aseprite Export Layer × Tag Combinations
 
-Exporting as spritesheets or individual images.
+Export combinations of layers and tags for modular characters — perfect for Unity!
 
-Organizing by tags and structured layer groups (e.g., head, torso, legs, etc.).
+---
 
-Features like splitting tags into rows or columns.
+## 📋 Description
 
-## ⚠️ Important Requirements:
+This Aseprite script allows you to export each **individual layer** into separate image files. It supports:
 
-No duplicate names between parent layer groups and child tags.
+- ✅ Export as **spritesheets** or **individual images**
+- ✅ Organizing by **tags** and **structured layer groups** (e.g., `Head`, `Torso`, `Leg`, etc.)
+- ✅ Splitting tags into **rows** or **columns**
 
-Layers without any associated tag will be skipped.
+> Great for Unity modular skin systems — easily swap weapons, body parts, effects.
 
-✅ Only layers that exist within a tag range will be exported.
+---
 
-✅ Layer groups must be clearly structured (e.g., head, torso, etc.).
+## ⚠️ Requirements & Notes
+
+- ⚠️ No **duplicate names** between:
+  - Layer groups and child **tags**
+  - Layer groups and child **layers**
+- ❌ Layers **outside any tag range** will be skipped.
+- ✅ All body skins must be inside a **named layer group**.
+- ✅ Only layers **inside tags** will be exported.
+- ✅ Layer groups should be **well-structured**.
 
 ![Aseprite GUI](https://github.com/ntd280804/Aseprite-Export-Combinations/blob/main/Aseprite.png)
 
-## 🛠️ How It Works:
-You can configure:
+---
 
-Output directory.
+## 📁 Layer & Tag Structure (Example)
 
-File name format (e.g., {layergroups}{tagname}{layername})
+Use this structure for a clean modular export:
 
-Export format: PNG, GIF, JPG.
+<ul>
+  <li><b>Sprite</b>
+    <ul>
+      <li><b>Head</b> <i>← Layer Group</i>
+        <ul>
+          <li>bare <i>← Variant</i></li>
+          <li>Red</li>
+          <li>Blue</li>
+        </ul>
+      </li>
+      <li><b>Torso</b>
+        <ul>
+          <li>bare</li>
+          <li>leather</li>
+          <li>iron</li>
+        </ul>
+      </li>
+      <li><b>Hand</b>
+        <ul>
+          <li>bare</li>
+          <li>metal</li>
+        </ul>
+      </li>
+      <li><b>Leg</b>
+        <ul>
+          <li>bare</li>
+          <li>armored</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ul>
 
-Group separator for nested layer names: -, _, /, etc.
+---
 
-Scale of the exported image.
+## 🛠️ Configuration Options
 
-Options:
+You can customize the export with the following:
 
-Split tags into rows or columns.
+| Option                | Description                                              |
+|-----------------------|----------------------------------------------------------|
+| 📁 Output Directory    | Where to save the exported files                         |
+| 🏷 File Name Format     | Use placeholders: `{layergroups}`, `{tagname}`, `{layername}` |
+| 🖼 Format              | PNG, GIF, JPG                                            |
+| 🔗 Group Separator     | For nested layer names (`-`, `_`, `/`, etc.)             |
+| 🔍 Tag Split Mode      | Choose between splitting tags into **Rows** or **Columns** |
+| 🔄 Scale               | Export scale multiplier (1x to 10x)                      |
+| 💾 Save Sprite         | Optionally save the original `.aseprite` after export    |
 
-Save the original .aseprite file after exporting.
+![Export UI](https://github.com/ntd280804/Aseprite-Export-Combinations/blob/main/Configuration.png)
 
-![Configuration of Export](https://github.com/ntd280804/Aseprite-Export-Combinations/blob/main/Configuration.png)
+---
+
+## 👨‍💻 Author & Credits
+
+- 🔧 Script by: **Nguyễn Trần Dinh**
+- 🧭 Based on: [PKGaspi's Aseprite Scripts](https://github.com/PKGaspi/AsepriteScripts)
+
+---
