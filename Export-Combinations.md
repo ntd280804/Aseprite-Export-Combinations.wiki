@@ -38,9 +38,9 @@ To maintain a clean and modular export structure, this script follows the patter
 
 Examples:
 
-Torso/Iron Armor/Idle.png
+- Torso/Iron Armor/Idle.png
 
-Torso/Golden Armor/Idle.png
+- Torso/Golden Armor/Idle.png
 
 ## Why This Structure?
 
@@ -67,7 +67,7 @@ You can customize the export with the following:
 | 📁 Output Directory    | Where to save the exported files                         |
 | 🏷 File Name Format     | Use placeholders: `{layergroups}`, `{tagname}`, `{layername}` |
 | 🖼 Format              | PNG, GIF, JPG                                            |
-| 🔗 Group Separator     | For nested layer names (`-`, `_`, `/`, etc.)             |
+| 🔗 Group Separator     | For nested layer names (`/`)             |
 | 🔍 Tag Split Mode      | Choose between splitting tags into **Rows** or **Columns** |
 | 🔄 Scale               | Export scale multiplier (1x to 10x)                      |
 | 💾 Save Sprite         | Optionally save the original `.aseprite` after export    |
