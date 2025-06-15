@@ -32,13 +32,29 @@ This Aseprite script allows you to export each **individual layer** into separat
 
 ## 📁 Layer & Tag Structure (Example)
 
-Use this structure for a clean modular export:
+To maintain a clean and modular export structure, this script follows the pattern:
 
 {layer_group_name}/{layer_name}/{tag_name}.png
 
-Examples: Character/Body/Idle.png or Weapon/Sword/Attack.png
+Examples:
 
-With this path structure, in Unity, you can easily create ScriptableObjects that mirror these exported paths. This allows for highly flexible and customizable modular components for characters, items, or any other assets, making it simple to swap and combine different parts.
+Torso/Iron Armor/Idle.png
+
+Torso/Golden Armor/Idle.png
+
+## Why This Structure?
+
+This path format is ideal for modular asset pipelines in game engines like Unity, Godot, or Unreal.
+
+It enables:
+
+🔄 Easy swapping of components (e.g., different armors or hairstyles)
+
+🧩 Plug-and-play combination of character parts
+
+📦 Automatic loading using Resources.Load or addressable paths
+
+🛠️ Cleaner ScriptableObject definitions matching asset paths
 
 ---
 
