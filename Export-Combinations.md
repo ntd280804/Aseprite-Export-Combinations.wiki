@@ -10,6 +10,7 @@ This Aseprite script allows you to export each **individual layer** into separat
 
 - ✅ Export as **spritesheets** or **individual images**
 - ✅ Organizing by **tags** and **structured layer groups** (e.g., `Head`, `Torso`, `Leg`, etc.)
+- ✅ Parsing **tag names** as Parent_Child (e.g., idle_sword, idle_staff)
 - ✅ Splitting tags into **rows** or **columns**
 
 > Great for Unity modular skin systems — easily swap weapons, body parts, effects.
@@ -21,6 +22,8 @@ This Aseprite script allows you to export each **individual layer** into separat
 - ⚠️ No **duplicate names** between:
   - Layer groups and child **tags**
   - Layer groups and child **layers**
+- ⚠️ Tags should follow this format: Parent_Child
+  - Example: idle_sword → **Parent tag name** = idle, **Child tag name** = sword
 - ❌ Layers **outside any tag range** will be skipped.
 - ✅ All body skins must be inside a **named layer group**.
 - ✅ Only layers **inside tags** will be exported.
@@ -34,13 +37,12 @@ This Aseprite script allows you to export each **individual layer** into separat
 
 To maintain a clean and modular export structure, this script follows the pattern:
 
-{layer_group_name}/{layer_name}/{tag_name}.png
+{layer_group_name}/{layer_name}/{parent_tag_name}/{child_tag_name}.png
 
 Examples:
 
-- Torso/Iron Armor/Idle.png
-
-- Torso/Golden Armor/Idle.png
+- Front Arm/Golden/Idle/Sword.png
+- Front Arm/Golden/Idle/Staff.png
 
 ## Why This Structure?
 
