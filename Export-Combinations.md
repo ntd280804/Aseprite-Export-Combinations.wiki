@@ -37,12 +37,13 @@ This Aseprite script allows you to export each **individual layer** into separat
 
 To maintain a clean and modular export structure, this script follows the pattern:
 
-{layer_group_name}/{parent_tag_name}/{child_tag_name}/{layer_name}.png
+LayerGroups/ParentTag/ChildTag/Layer.png
 
 Examples:
 
 - Front Arm/Idle/Sword/Golden.png
 - Front Arm/Idle/Staff/Wooden.png
+- Head/Idle/Staff/ReadHair.png
 
 ## Why This Structure?
 
