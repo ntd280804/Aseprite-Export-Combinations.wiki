@@ -34,38 +34,7 @@ This Aseprite script allows you to export each **individual layer** into separat
 
 Use this structure for a clean modular export:
 
-<ul>
-  <li><b>Sprite</b>
-    <ul>
-      <li><b>Head</b> <i>← Layer Group</i>
-        <ul>
-          <li>bare <i>← Variant</i></li>
-          <li>Red</li>
-          <li>Blue</li>
-        </ul>
-      </li>
-      <li><b>Torso</b>
-        <ul>
-          <li>bare</li>
-          <li>leather</li>
-          <li>iron</li>
-        </ul>
-      </li>
-      <li><b>Hand</b>
-        <ul>
-          <li>bare</li>
-          <li>metal</li>
-        </ul>
-      </li>
-      <li><b>Leg</b>
-        <ul>
-          <li>bare</li>
-          <li>armored</li>
-        </ul>
-      </li>
-    </ul>
-  </li>
-</ul>
+{layergroups}/{layername}/{tagname}.png
 
 ---
 
