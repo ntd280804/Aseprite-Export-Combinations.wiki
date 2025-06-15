@@ -68,9 +68,9 @@ LayerGroups/TagLevel1/TagLevel2/.../Layer.png
 
 Examples:
 
-- Front Arm/Idle/Sword/Golden.png
-- Front Arm/Idle/Staff/Wooden.png
-- Front Arm/Run/Staff/Loop/Wooden.png
+- FrontArm/Idle/Sword/Golden.png
+- FrontArm/Idle/Staff/Wooden.png
+- FrontArm/Run/Staff/Loop/Wooden.png
 
 ## Why This Structure?
 
