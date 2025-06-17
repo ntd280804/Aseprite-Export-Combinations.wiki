@@ -40,7 +40,7 @@ Ideal for modular character systems, it enables exporting thousands of variants 
   - A **layer group** and any of its **child layers**
   - **Tags** that appear at the same level in the hierarchy
 - ⚠️ Tags must use underscores (_) to define hierarchy: TagLevel1_TagLevel2_...
-  - Example: Run_Bow_Loop→ **TagLevel1 Name** = Run, **TagLevel2 Name** = Bow , **TagLevel3 Name** = Loop.
+  - Example: Run_Loop→ **TagLevel1 Name** = Run, **TagLevel2 Name** = Loop.
 - ❌ Layers **outside any tag range** will be skipped.
 - ✅ All body skins must be inside a **named layer group**.
 - ✅ Only layers **inside tags** will be exported.
@@ -68,9 +68,9 @@ LayerGroups/TagLevel1/TagLevel2/.../Layer.png
 
 Examples:
 
-- FrontArm/Idle/Sword/Golden.png
-- FrontArm/Idle/Staff/Wooden.png
-- FrontArm/Run/Staff/Loop/Wooden.png
+- FrontArm/Idle/Golden.png
+- FrontArm/Idle/Wooden.png
+- Weapon/Run/Loop/Wooden.png
 
 ## Why This Structure?
 
